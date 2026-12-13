@@ -12,8 +12,7 @@
 , curl
 , libarchive
 , openssl
-, pipewire
-, cli11
+, libpulseaudio
 , nlohmann_json
 , clang
 , mold
@@ -53,16 +52,14 @@ stdenv.mkDerivation {
     curl
     libarchive
     openssl
-    pipewire
+    libpulseaudio
     qt6.qtbase
-    cli11
     nlohmann_json
     clang
     mold
   ];
   cmakeFlags = [
     "-DVINPUT_ENABLE_LOCAL_ASR=OFF"
-    "-DVINPUT_FETCH_CLI11=OFF"
     "-DCMAKE_BUILD_TYPE=Release"
     "-DCMAKE_C_COMPILER=clang"
     "-DCMAKE_CXX_COMPILER=clang++"
