@@ -2,10 +2,10 @@
 
 let
   pname = "dbx";
-  version = "0.6.71";
+  version = "0.6.83";
   src = fetchurl {
     url = "https://github.com/t8y2/dbx/releases/download/v${version}/DBX_${version}_amd64.AppImage";
-    hash = "sha256-M5slMZUOVw97WVADgcH3kdLGXBQ4gqR1SqkrCpCgvdg=";
+    hash = "sha256-ue8cui4cCd9oV5GXaHZLhau5YcdI1a4aZ19c8TmoJHA=";
   };
   contents = appimageTools.extract { inherit pname version src; };
 in
