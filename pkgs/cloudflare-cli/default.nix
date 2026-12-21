@@ -16,12 +16,12 @@ let
 in
 (buildNpmPackage.override { inherit nodejs; }) rec {
   pname = "cloudflare-cli";
-  version = "1.0.0-rc.7";
+  version = "1.2.0";
 
   # Use the published bundle, matching `npm install -g cf`.
   src = fetchurl {
     url = "https://registry.npmjs.org/cf/-/cf-${version}.tgz";
-    hash = "sha256-wFK2S5B7ycnef7eoYB2ma+DO1tcBOlBkc7dKC9XvWfU=";
+    hash = "sha256-rBLVCjH+UTWcKYYyz5p0ZwGUNm2/QUvPssMEuZkHqVE=";
   };
   sourceRoot = "package";
 
@@ -35,7 +35,7 @@ in
     '
     cp ${./package-lock.json} package-lock.json
   '';
-  npmDepsHash = "sha256-vUObadGBxU13JNbOu+97gagsvEatVvzS2Wv64ViQrBc=";
+  npmDepsHash = "sha256-M88eHJpWG+4Z5pSB5mm+6wLiuCOoVqCwHlx4P+dQZso=";
   dontNpmBuild = true;
   npmFlags = [ "--ignore-scripts" ];
 
