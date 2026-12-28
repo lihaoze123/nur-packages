@@ -23,13 +23,13 @@
 
 stdenv.mkDerivation {
   pname = "fcitx5-vinput-lite";
-  version = "2.5.0";
+  version = "3.0.1";
 
   src = fetchFromGitHub {
     owner = "xifan2333";
     repo = "fcitx5-vinput";
-    rev = "66a4ac2f631889a1700b5af03e42a71be6852fbe";
-    hash = "sha256-T1DI9WXTWJ8pNbCa1JHbLyvbpt4oqaGtDb48cBsq89U=";
+    rev = "72865a6daedecf8f9151669d7696fb22ff97eaae";
+    hash = "sha256-GJ9M7hVcvXII43OcElI8O/XlCSXWCJSHR8qCb573EOI=";
   };
 
   patches = lib.optional withKeyRepeatFix ./vinput-key-repeat.patch;
