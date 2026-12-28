@@ -6,8 +6,8 @@ let
   upstreamSrc = fetchFromGitHub {
     owner = "zhl-HFUT";
     repo = "vtype-linux";
-    rev = "a0c8e06e547b97ce1ac764612cb5d8d516a0db54";
-    hash = "sha256-t6Un1NQkYCT46JT+RijhFPk+wrt7FeT/jAevHF6VwjQ=";
+    rev = "c7ee9467b7413a3c99fb506c20067b080f768f91";
+    hash = "sha256-9Bb+ICZP0K47niPzOa6h7MIZf8PrEfC/lOXEjXzs34A=";
   };
   src = applyPatches {
     name = "vtype-linux-source";
@@ -21,7 +21,7 @@ let
     export WETYPE_SNAPPY_LIBRARY="${lib.getLib snappy}/lib/libsnappy.so"
     exec ${python}/bin/python3 "$@"
   '';
-  version = "0.2.0";
+  version = "0.3.0";
   ndk = fetchurl {
     url = "https://dl.google.com/android/repository/android-ndk-r27c-linux.zip";
     hash = "sha256-WcL23JZ0O12vXRYmaEZAsgpr0rHYWxMVa5AzN0G61cw=";
