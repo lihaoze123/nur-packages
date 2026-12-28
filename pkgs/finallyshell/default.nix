@@ -35,7 +35,7 @@
 
 let
   pname = "finallyshell";
-  version = "0.4.0";
+  version = "0.6.0";
 
   runtimeLibs = [
     at-spi2-atk
@@ -67,7 +67,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://github.com/TooonyChen/finallyshell/releases/download/v${version}/finallyshell_${version}_amd64.deb";
-    hash = "sha256-xflGTDAxHhfmOjzfPtxMtUyjZigmnoh+ATybbB9/PZ0=";
+    hash = "sha256-hdTw0tVWkuc2ZHRgBwXWoXF2SzK5EC00q/F2iVRoNNE=";
   };
 
   nativeBuildInputs = [
