@@ -3,10 +3,10 @@
 # Official honk full build with native API and embedded doona.
 stdenvNoCC.mkDerivation {
   pname = "honk-core";
-  version = "0.1.0-beta.7";
+  version = "0.1.0-beta.8";
   src = fetchurl {
-    url = "https://github.com/daeuniverse/honk/releases/download/v0.1.0-beta.7/honk-core-v0.1.0-beta.7-x86_64-unknown-linux-musl-full.tar.gz";
-    hash = "sha256-nz0iSo3OOPfhUcYUB6tu3bPHoYJ18T6zdDMCsaEgxmw=";
+    url = "https://github.com/daeuniverse/honk/releases/download/v0.1.0-beta.8/honk-core-v0.1.0-beta.8-x86_64-unknown-linux-musl-full.tar.gz";
+    hash = "sha256-INeFp4bV3e9S/u0bRlzqfwvJy7xfXWUEM+UHjLwal50=";
   };
   dontConfigure = true;
   dontBuild = true;
